@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crystal Water | Water Tanker Supply in Palarivattom, Ernakulam</title>
+<meta name="description" content="Crystal Water supplies water by tanker lorry in 2,000L, 6,000L, 12,000L, 24,000L and 32,000L sizes. Call +91 9074805406.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<style>
+  /* ====== MAIN COLOURS (change here) ====== */
+  :root{--navy:#06213a;--blue:#0a6ebd;--aqua:#22c1dc;--light:#f2f9fd;--green:#12874a;--text:#334155}
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{font-family:Manrope,system-ui,"Segoe UI",Arial,sans-serif;color:var(--text);line-height:1.65;background:#fff;overflow-x:hidden}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{color:var(--navy);line-height:1.15;font-weight:800;letter-spacing:-.02em}
+
+  #progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--aqua),var(--blue));z-index:30}
+
+  header{position:fixed;top:0;left:0;right:0;z-index:20;padding:18px 0;transition:.3s}
+  header.scrolled{background:rgba(255,255,255,.93);backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(6,33,58,.1);padding:10px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+  .logo{font-family:"Playfair Display",Georgia,serif;font-size:1.75rem;font-weight:700;text-decoration:none;color:#fff;white-space:nowrap}
+  .logo em{color:var(--aqua)}
+  .scrolled .logo{color:var(--navy)}
+  .scrolled .logo em{color:var(--blue)}
+  nav{display:flex;gap:26px;flex-wrap:wrap}
+  nav a{color:#fff;text-decoration:none;font-weight:700;font-size:.93rem;padding:4px 0;border-bottom:2px solid transparent;transition:.25s}
+  nav a:hover,nav a.active{border-color:var(--aqua)}
+  .scrolled nav a{color:var(--navy)}
+
+  .btn{display:inline-block;padding:15px 30px;border-radius:50px;font:700 1rem Manrope,system-ui,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,33,58,.25)}
+  .btn-aqua{background:linear-gradient(120deg,var(--aqua),#7de3f0);color:var(--navy)}
+  .btn-blue{background:linear-gradient(120deg,var(--blue),#0b86c9);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-line{border:2px solid rgba(255,255,255,.6);color:#fff}
+
+  /* ====== BANNER ======
+     Upload a wide photo of your lorry named  lorry1.jpg  to show it here */
+  .hero{position:relative;min-height:460px;display:flex;align-items:center;color:#fff;padding:110px 0 130px;overflow:hidden;background:var(--navy)}
+  .hero-bg{position:absolute;inset:0;background:url("lorry1.jpg") center/cover no-repeat,radial-gradient(circle at 80% 30%,#1596c4,transparent 55%),linear-gradient(135deg,#06213a,#0a4f87);animation:zoom 14s ease-out both}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,33,58,.9),rgba(6,33,58,.35))}
+  .hero .wrap{position:relative;z-index:2;width:100%}
+  .tag{display:inline-block;border:1px solid rgba(255,255,255,.35);border-radius:50px;padding:7px 18px;font-size:.85rem;font-weight:700;margin-bottom:24px;background:rgba(255,255,255,.08)}
+  .hero h1{color:#fff;font-size:clamp(2.1rem,5vw,3.5rem);max-width:780px;margin-bottom:22px}
+  .hero h1 em{font-family:"Playfair Display",Georgia,serif;color:var(--aqua)}
+  .hero p{font-size:1.15rem;max-width:560px;color:#dbeafe}
+  .buttons{display:flex;gap:14px;flex-wrap:wrap}
+  .wave{position:absolute;bottom:-1px;left:0;width:100%;height:110px;z-index:2}
+  .wave path{animation:wave 14s linear infinite}
+  .wave .w1{fill:rgba(34,193,220,.28);animation-duration:18s}
+  .wave .w2{fill:rgba(125,227,240,.4);animation-duration:12s;animation-direction:reverse}
+  .wave .w3{fill:#fff;stroke:#7de3f0;stroke-width:3;vector-effect:non-scaling-stroke}
+
+  .stats{position:relative;z-index:3;margin-top:-20px}
+  .stats .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,300px));justify-content:center;gap:16px;text-align:center}
+  .stat{background:#fff;border-radius:18px;padding:22px 10px;box-shadow:0 14px 40px rgba(6,33,58,.1)}
+  .stat b{display:block;font-size:1.8rem;color:var(--blue);line-height:1.2}
+  .stat span{font-size:.9rem}
+
+  section{padding:100px 0}
+  section.alt{background:var(--light)}
+  .head{text-align:center;max-width:620px;margin:0 auto 50px}
+  .head small{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.18em;font-size:.75rem}
+  .head h2{font-size:clamp(2rem,4.5vw,2.8rem);margin:8px 0 10px}
+
+  .grid{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+  .card{background:#fff;border:1px solid #e2eef6;border-radius:24px;padding:34px 26px;flex:1 1 290px;max-width:350px;box-shadow:0 10px 34px rgba(6,33,58,.06);display:flex;flex-direction:column;align-items:flex-start;position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--blue),var(--aqua))}
+  .card:hover{box-shadow:0 22px 50px rgba(10,110,189,.2);border-color:var(--aqua)}
+  .size{font-size:2.8rem;font-weight:800;color:var(--navy);line-height:1.1}
+  .size small{font-size:1rem;color:var(--blue);margin-left:6px}
+  .card p{margin:10px 0 18px;flex:1}
+  .level{width:100%;height:8px;background:#e6f2f9;border-radius:9px;margin-bottom:24px;overflow:hidden}
+  .level i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--aqua));border-radius:9px}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .step{background:#fff;border-radius:20px;padding:30px;box-shadow:0 10px 34px rgba(6,33,58,.06)}
+  .step b{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;margin-bottom:16px}
+
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+  .frame{border-radius:20px;overflow:hidden;box-shadow:0 14px 36px rgba(6,33,58,.14)}
+  .photo{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#dbeefa;transition:transform .6s}
+  .frame:hover .photo{transform:scale(1.07)}
+
+  form{max-width:620px;margin:0 auto;background:#fff;border-radius:26px;padding:38px;box-shadow:0 24px 60px rgba(6,33,58,.12);display:grid;gap:18px}
+  label{font-weight:700;color:var(--navy);display:grid;gap:6px;font-size:.92rem}
+  input,select,textarea{font:inherit;font-weight:500;padding:14px 16px;border:1.5px solid #d5e4ee;border-radius:14px;width:100%;background:#fbfdff;color:var(--navy);transition:.2s}
+  input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px rgba(10,110,189,.15)}
+  #formMsg{text-align:center;font-weight:700}
+
+  .contact{max-width:620px;margin:0 auto}
+  .info{background:linear-gradient(150deg,var(--navy),var(--blue));color:#fff;border-radius:24px;padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px}
+  .info h3{color:#fff;font-family:"Playfair Display",Georgia,serif;font-size:2rem}
+
+
+  .float{position:fixed;right:18px;bottom:18px;z-index:15;box-shadow:0 10px 30px rgba(6,33,58,.35);opacity:0;pointer-events:none}
+  .float.show{opacity:1;pointer-events:auto}
+
+  /* Scroll animation */
+  .js .reveal{opacity:0;translate:0 40px;transition:opacity .8s,translate .8s,transform .25s,box-shadow .25s}
+  .js .reveal.in{opacity:1;translate:0 0}
+  .js .card.reveal.in:hover{transform:translateY(-8px)}
+
+  @keyframes rise{to{transform:translateY(-900px)}}
+  @keyframes sway{from{transform:translateX(-12px)}to{transform:translateX(12px)}}
+  @keyframes bob{from{transform:translateY(-10px) rotate(-2deg)}to{transform:translateY(10px) rotate(2deg)}}
+  @keyframes tail{from{transform:scaleX(1) skewY(-9deg)}to{transform:scaleX(.82) skewY(9deg)}}
+  @keyframes fin{from{transform:rotate(-12deg)}to{transform:rotate(14deg)}}
+  @keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+  @keyframes wave{to{transform:translateX(-1440px)}}
+
+  /* Three-line menu */
+  header .wrap{position:relative;flex-wrap:nowrap}
+  header.open{background:rgba(255,255,255,.96);box-shadow:0 8px 30px rgba(6,33,58,.1)}
+  header.open .logo{color:var(--navy)}
+  header.open .logo em{color:var(--blue)}
+  #menuBtn{width:48px;height:48px;border:0;border-radius:14px;background:rgba(255,255,255,.16);cursor:pointer;display:grid;place-content:center;gap:5px}
+  #menuBtn span{display:block;width:22px;height:2.5px;border-radius:3px;background:#fff;transition:.25s}
+  .scrolled #menuBtn,.open #menuBtn{background:var(--navy)}
+  .open #menuBtn span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+  .open #menuBtn span:nth-child(2){opacity:0}
+  .open #menuBtn span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+  nav{position:absolute;top:calc(100% + 10px);right:22px;width:min(300px,calc(100vw - 44px));max-height:calc(100vh - 100px);overflow-y:auto;flex-direction:column;flex-wrap:nowrap;gap:8px;background:#fff;padding:18px;border-radius:20px;box-shadow:0 24px 60px rgba(6,33,58,.3);visibility:hidden;opacity:0;translate:0 -10px;transition:.25s}
+  .open nav{visibility:visible;opacity:1;translate:0 0}
+  nav a,.scrolled nav a{color:var(--navy);padding:8px 4px}
+  nav a.btn{text-align:center;border:0;padding:13px}
+  nav a.btn-green,.scrolled nav a.btn-green{color:#fff}
+
+  .book{margin-top:26px}
+  footer{background:var(--navy);color:#bcd3e6;padding:20px 0 14px;font-size:.9rem;border-top:3px solid var(--aqua)}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 24px}
+  footer .logo{color:#fff;font-size:1.3rem}
+  footer a{color:#fff;font-weight:700;text-decoration:none}
+  .copy{text-align:center;font-size:.78rem;border-top:1px solid rgba(255,255,255,.12);margin-top:12px;padding:12px 22px 0}
+  @media(max-width:600px){footer .wrap{flex-direction:column;text-align:center}}
+  .loc{display:grid;gap:8px}
+  .loc b{color:var(--navy);font-size:.92rem}
+  #locMsg{font-size:.9rem;text-align:center}
+  .bubbles{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+  .bubbles span{position:absolute;top:100%;animation:rise linear infinite}
+  .bubbles i{display:block;width:100%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(255,255,255,.35);
+    background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.95) 0 6%,rgba(255,255,255,.3) 12%,transparent 30%),radial-gradient(circle at 70% 76%,rgba(125,227,240,.55),transparent 28%),radial-gradient(circle,transparent 52%,rgba(125,227,240,.18) 72%,rgba(255,255,255,.45) 100%);
+    box-shadow:inset 0 0 10px rgba(255,255,255,.25);animation:sway ease-in-out infinite alternate}
+  .fishes{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+  .fish{position:absolute;left:0}
+  .fish div{animation:bob 3.5s ease-in-out infinite alternate}
+  .fish svg{display:block;width:100%;overflow:visible;filter:drop-shadow(0 8px 8px rgba(0,0,0,.3))}
+  .fish.back svg{transform:scaleX(-1)}
+  .fish .tail{transform-origin:52px 50px;animation:tail .55s ease-in-out infinite alternate}
+  .fish .fin{transform-origin:122px 62px;animation:fin .9s ease-in-out infinite alternate}
+  .truck{width:64px;height:40px;fill:var(--blue);margin-bottom:12px}
+  .card:hover .truck{fill:var(--aqua)}
+  .phone{font-size:1.1rem;font-weight:700}
+  .phone a{color:#fff;white-space:nowrap}
+
+  @media(max-width:820px){
+    header{padding:12px 0}
+    section{padding:70px 0}
+    .steps{grid-template-columns:1fr}
+    .stats .wrap{gap:8px}
+    .stat b{font-size:1.25rem}
+    .stat span{font-size:.75rem}
+    form{padding:24px}
+  }
+  @media(max-width:600px){.wave{height:75px}.fishes{opacity:.7}.fish div{zoom:.7}}
+  @media(prefers-reduced-motion:reduce){
+    .bubbles,.fishes{display:none}
+    html{scroll-behavior:auto}
+    *{animation:none!important;transition:none!important}
+  }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<header id="header">
+  <div class="wrap">
+    <a href="#home" class="logo">Crystal <em>Water</em></a>
+    <button id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav id="menu">
+      <a href="#home">Home</a>
+      <a href="#tankers">Tankers</a>
+      <a href="#photos">Photos</a>
+      <a href="#order">Booking Form</a>
+      <a href="#contact">Find Us</a>
+      <!-- PHONE and WHATSAPP buttons -->
+      <a class="btn btn-aqua" href="tel:+919074805406">Order Now</a>
+      <a class="btn btn-green" href="https://wa.me/919074805406?text=Hello%20Crystal%20Water%2C%20I%20would%20like%20to%20book%20a%20water%20tanker." target="_blank" rel="noopener">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ========== BANNER ========== -->
+<div class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="bubbles" id="bubbles" aria-hidden="true"></div>
+  <div class="fishes" id="fishes" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="tag">We promise our quality</span>
+    <h1>Water delivered,<br><em>right to your door.</em></h1>
+    <p>Tanker lorry water supply from 2,000 to 32,000 litres for homes, apartments, businesses, and construction sites.</p>
+    <a href="tel:+919074805406" class="btn btn-aqua book">Book Now</a>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="w1" d="M0 55C240 0 480 0 720 55S1200 110 1440 55S1920 0 2160 55S2640 110 2880 55V120H0Z"/>
+    <path class="w2" d="M0 70C240 110 480 110 720 70S1200 30 1440 70S1920 110 2160 70S2640 30 2880 70V120H0Z"/>
+    <path class="w3" d="M0 85C240 50 480 50 720 85S1200 120 1440 85S1920 50 2160 85S2640 120 2880 85V140H0Z"/>
+  </svg>
+</div>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat reveal"><b>2,000 L</b><span>Smallest load</span></div>
+    <div class="stat reveal"><b>32,000 L</b><span>Largest load</span></div>
+  </div>
+</div>
+
+<!-- ========== TANKER SIZES ========== -->
+<section id="tankers">
+  <div class="wrap">
+    <div class="head reveal"><small>Our fleet</small><h2>Choose your tanker</h2><p>Pick the size that fits your storage and daily use.</p></div>
+    <div class="grid">
+      <div class="card reveal"><svg class="truck" viewBox="0 0 64 40" aria-hidden="true"><rect x="2" y="8" width="40" height="20" rx="10"/><path d="M45 13h9l8 9v8H45z"/><circle cx="14" cy="32" r="5"/><circle cx="30" cy="32" r="5"/><circle cx="53" cy="32" r="5"/></svg><div class="size">2,000<small>litres</small></div><p>Small top-ups and houses with limited storage.</p><div class="level"><i style="width:6%"></i></div><a href="#order" class="btn btn-blue" data-size="2,000 L">Book this size</a></div>
+      <div class="card reveal"><svg class="truck" viewBox="0 0 64 40" aria-hidden="true"><rect x="2" y="8" width="40" height="20" rx="10"/><path d="M45 13h9l8 9v8H45z"/><circle cx="14" cy="32" r="5"/><circle cx="30" cy="32" r="5"/><circle cx="53" cy="32" r="5"/></svg><div class="size">6,000<small>litres</small></div><p>Homes and small shops.</p><div class="level"><i style="width:19%"></i></div><a href="#order" class="btn btn-blue" data-size="6,000 L">Book this size</a></div>
+      <div class="card reveal"><svg class="truck" viewBox="0 0 64 40" aria-hidden="true"><rect x="2" y="8" width="40" height="20" rx="10"/><path d="M45 13h9l8 9v8H45z"/><circle cx="14" cy="32" r="5"/><circle cx="30" cy="32" r="5"/><circle cx="53" cy="32" r="5"/></svg><div class="size">12,000<small>litres</small></div><p>Large houses, offices and restaurants.</p><div class="level"><i style="width:38%"></i></div><a href="#order" class="btn btn-blue" data-size="12,000 L">Book this size</a></div>
+      <div class="card reveal"><svg class="truck" viewBox="0 0 64 40" aria-hidden="true"><rect x="2" y="8" width="40" height="20" rx="10"/><path d="M45 13h9l8 9v8H45z"/><circle cx="14" cy="32" r="5"/><circle cx="30" cy="32" r="5"/><circle cx="53" cy="32" r="5"/></svg><div class="size">24,000<small>litres</small></div><p>Apartments, hostels and institutions.</p><div class="level"><i style="width:75%"></i></div><a href="#order" class="btn btn-blue" data-size="24,000 L">Book this size</a></div>
+      <div class="card reveal"><svg class="truck" viewBox="0 0 64 40" aria-hidden="true"><rect x="2" y="8" width="40" height="20" rx="10"/><path d="M45 13h9l8 9v8H45z"/><circle cx="14" cy="32" r="5"/><circle cx="30" cy="32" r="5"/><circle cx="53" cy="32" r="5"/></svg><div class="size">32,000<small>litres</small></div><p>Bulk supply for large complexes and construction sites.</p><div class="level"><i style="width:100%"></i></div><a href="#order" class="btn btn-blue" data-size="32,000 L">Book this size</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== HOW TO ORDER ========== -->
+<section class="alt">
+  <div class="wrap">
+    <div class="head reveal"><small>Simple process</small><h2>Order in three steps</h2></div>
+    <div class="steps">
+      <div class="step reveal"><b>1</b><h3>Choose a size</h3><p>Select the tanker that suits your need.</p></div>
+      <div class="step reveal"><b>2</b><h3>Send your details</h3><p>Share your location and the date you need water.</p></div>
+      <div class="step reveal"><b>3</b><h3>Receive your water</h3><p>We confirm your order and arrange delivery.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PHOTO GALLERY ========== -->
+<section id="photos">
+  <div class="wrap">
+    <div class="head reveal"><small>Gallery</small><h2>Our lorries</h2><p>The tankers that deliver your water.</p></div>
+    <!-- To add more photos, copy one line below and change the file name -->
+    <div class="gallery">
+      <div class="frame reveal"><img class="photo" src="lorry2.jpg" alt="Water tanker lorry"></div>
+      <div class="frame reveal"><img class="photo" src="lorry3.jpg" alt="Water tanker lorry"></div>
+      <div class="frame reveal"><img class="photo" src="lorry4.jpg" alt="Water tanker lorry"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ORDER FORM ========== -->
+<section class="alt" id="order">
+  <div class="wrap">
+    <div class="head reveal"><small>Book now</small><h2>Order water</h2><p>Fill in the details and send them to us on WhatsApp.</p></div>
+    <form id="orderForm" class="reveal">
+      <label>Your name <input id="name" required></label>
+      <label>Tanker size
+        <select id="size">
+          <option>2,000 L</option>
+          <option>6,000 L</option>
+          <option>12,000 L</option>
+          <option>24,000 L</option>
+          <option>32,000 L</option>
+        </select>
+      </label>
+      <div class="loc">
+        <b>Delivery location</b>
+        <button type="button" id="locBtn" class="btn btn-blue">Enable your location</button>
+        <p id="locMsg" role="status">Tap the button while you are at the delivery spot.</p>
+      </div>
+      <label>Date needed <input type="date" id="date"></label>
+      <button type="submit" class="btn btn-green">Send on WhatsApp</button>
+      <p id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="head reveal"><small>Find us</small><h2>Contact us</h2></div>
+    <div class="contact">
+      <div class="info reveal">
+        <h3>Crystal Water</h3>
+        <p>Pipeline Junction, Pipeline Road,<br>behind EMC Hospital,<br>Palarivattom, Ernakulam,<br>Kerala 682028</p>
+        <p class="phone">Mobile: <a href="tel:+919074805406">+91 90748 05406</a></p>
+        <a class="btn btn-green" href="https://wa.me/919074805406" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-aqua" href="https://maps.app.goo.gl/DpCnA9qNYCe8rStg7" target="_blank" rel="noopener">View on Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo">Crystal <em>Water</em></div>
+    <p>We promise our quality</p>
+    <a href="tel:+919074805406">+91 90748 05406</a>
+  </div>
+  <p class="copy">&copy; <span id="year"></span> Crystal Water. All rights reserved.</p>
+</footer>
+
+<a href="tel:+919074805406" class="btn btn-aqua float" id="float">Order Now</a>
+
+<script>
+  /* WhatsApp number used by the booking form.
+     To change your number, also search this file for 9074805406 and 90748 05406 */
+  const WHATSAPP = "919074805406";
+
+  const $ = id => document.getElementById(id);
+  $("year").textContent = new Date().getFullYear();
+
+  document.querySelectorAll("[data-size]").forEach(b =>
+    b.addEventListener("click", () => $("size").value = b.dataset.size));
+
+  /* Customer's location */
+  let mapLink = "", locationFailed = false;
+  function locationError(text){
+    locationFailed = true;
+    $("locBtn").disabled = false;
+    $("locBtn").textContent = "Enable your location";
+    $("locMsg").textContent = text + " You can also send your order now and share your location in the WhatsApp chat.";
+  }
+  function locationFound(pos){
+    const {latitude, longitude, accuracy} = pos.coords;
+    mapLink = `https://www.google.com/maps?q=${latitude.toFixed(6)},${longitude.toFixed(6)}`;
+    locationFailed = false;
+    $("formMsg").textContent = "";
+    $("locBtn").disabled = false;
+    $("locBtn").textContent = "Location added \u2713 (tap to update)";
+    $("locMsg").textContent = `Accurate to about ${Math.round(accuracy)} metres. `;
+    const a = document.createElement("a");
+    a.href = mapLink; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Check on map";
+    $("locMsg").append(a);
+  }
+  function askLocation(precise){
+    navigator.geolocation.getCurrentPosition(locationFound, err => {
+      if (err.code === 1) {
+        locationError(window.self !== window.top
+          ? "Location is blocked inside this preview. Open the published website in Chrome or Safari."
+          : "Location permission is blocked. Turn on your phone's Location, allow it for this website in the browser settings, then tap again.");
+      } else if (precise) {
+        askLocation(false);   // second try using network location
+      } else {
+        locationError("Your location was not found. Turn on your phone's Location and tap again.");
+      }
+    }, {enableHighAccuracy:precise, timeout:15000, maximumAge:0});
+  }
+  $("locBtn").addEventListener("click", () => {
+    if (!window.isSecureContext || !navigator.geolocation)
+      return locationError("Location works only on the published https website, in Chrome or Safari.");
+    mapLink = "";
+    $("locBtn").disabled = true;
+    $("locBtn").textContent = "Finding your location...";
+    askLocation(true);
+  });
+
+  $("orderForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const val = id => $(id).value.trim();
+    if (!mapLink && !locationFailed) {
+      $("formMsg").textContent = "Please tap \"Enable your location\" first.";
+      return;
+    }
+    $("formMsg").textContent = "";
+    const text = `Hello Crystal Water, I need a water tanker.\nName: ${val("name")}\nSize: ${val("size")}\nLocation: ${mapLink || "I will share it in this chat"}\nDate: ${val("date") || "As soon as possible"}`;
+    window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text), "_blank");
+  });
+
+  /* Header, progress bar, menu highlight and floating button */
+  const links = document.querySelectorAll('nav a[href^="#"]');
+  const menuBtn = $("menuBtn");
+  function setMenu(open){
+    $("header").classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", open);
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+  menuBtn.addEventListener("click", () => setMenu(!$("header").classList.contains("open")));
+  document.addEventListener("click", e => { if (!menuBtn.contains(e.target)) setMenu(false); });
+  addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+  function onScroll(){
+    const y = window.scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    $("header").classList.toggle("scrolled", y > 40);
+    $("progress").style.width = (max > 0 ? y / max * 100 : 0) + "%";
+    const orderTop = $("order").getBoundingClientRect().top;
+    $("float").classList.toggle("show", y > innerHeight * .7 && orderTop > innerHeight * .6);
+    links.forEach(a => {
+      const r = document.querySelector(a.hash).getBoundingClientRect();
+      a.classList.toggle("active", r.top < innerHeight / 2 && r.bottom > innerHeight / 2);
+    });
+  }
+  addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+
+  /* Fade-in while scrolling */
+  if ("IntersectionObserver" in window) {
+    document.documentElement.classList.add("js");
+    const io = new IntersectionObserver(list => list.forEach(x => {
+      if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); }
+    }), {threshold:.1});
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+  }
+
+  /* Bubbles in the banner (change 9 for more or fewer) */
+  for (let n = 0; n < 9; n++) {
+    const b = document.createElement("span"), i = document.createElement("i");
+    const size = 6 + Math.pow(Math.random(), 2) * 28, time = 16 - size / 8 + Math.random() * 5;
+    b.style.cssText = `left:${Math.random() * 97}%;width:${size}px;animation-duration:${time}s;animation-delay:-${Math.random() * time}s`;
+    i.style.animationDuration = (2 + Math.random() * 2.5) + "s";
+    b.append(i);
+    $("bubbles").append(b);
+  }
+
+  /* Fish in the banner: now and then, at a random height, size, speed and direction.
+     For more fish add another swimFish line at the bottom. Bigger pause numbers mean fewer fish. */
+  const colours = [["#b4480f","#ff9a3c","#ff7a1a"], ["#2b4a63","#b9d3e2","#7fa9c4"],
+                   ["#9a6a08","#ffd35a","#f2a91c"], ["#1d5b70","#8fe0e8","#45b7c9"]];
+  const random = (min, max) => min + Math.random() * (max - min);
+  function swimFish(n){
+    const [back, side, fin] = colours[Math.floor(Math.random() * colours.length)];
+    const leftward = Math.random() < .5;
+    const width = random(70, 140);
+    const f = document.createElement("span");
+    f.className = "fish" + (leftward ? " back" : "");
+    f.style.cssText = `top:${random(12, 72)}%;width:${width}px`;
+    const body = "M188 52C172 30 140 18 108 22C84 25 66 38 46 46V55C66 62 84 77 112 78C146 79 174 68 188 52Z";
+    f.innerHTML = `<div><svg viewBox="0 0 200 100">
+      <defs>
+        <linearGradient id="skin${n}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${back}"/><stop offset=".48" stop-color="${side}"/><stop offset="1" stop-color="#fff4e6"/></linearGradient>
+        <pattern id="scale${n}" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0Q8 5 0 10M5 -5Q13 0 5 5M5 5Q13 10 5 15" fill="none" stroke="#fff" stroke-opacity=".35"/></pattern>
+      </defs>
+      <path class="tail" d="M54 50C36 42 24 22 6 18C14 34 16 44 24 50C16 58 13 70 5 84C25 79 37 60 54 51Z" fill="${fin}" opacity=".92"/>
+      <path d="M82 31C92 8 120 4 140 24Z M92 72C94 90 108 94 122 77Z" fill="${fin}" opacity=".85"/>
+      <path d="${body}" fill="url(#skin${n})"/>
+      <path d="${body}" fill="url(#scale${n})"/>
+      <path d="M58 50Q105 44 146 50M150 29Q136 50 150 72" fill="none" stroke="${back}" stroke-width="1.6" stroke-opacity=".6"/>
+      <path class="fin" d="M128 58C112 58 98 68 96 80C112 79 124 72 130 62Z" fill="${fin}" opacity=".75"/>
+      <circle cx="165" cy="44" r="7" fill="#fff"/><circle cx="166.5" cy="44" r="4.3" fill="#08121c"/><circle cx="168" cy="42" r="1.4" fill="#fff"/>
+      <path d="M187 54Q180 57 174 55" fill="none" stroke="${back}" stroke-width="2"/>
+    </svg></div>`;
+    $("fishes").replaceChildren(...[...$("fishes").children].filter(c => c.dataset.n != n), f);
+    f.dataset.n = n;
+    const start = `translateX(${-width - 40}px)`, end = `translateX(${$("home").offsetWidth + 40}px)`;
+    f.animate({transform: leftward ? [end, start] : [start, end]}, {duration: random(18, 30) * 1000, fill: "both"})
+     .onfinish = () => { f.remove(); setTimeout(() => swimFish(n), random(6, 16) * 1000); };
+  }
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    setTimeout(() => swimFish(1), random(1, 3) * 1000);
+    setTimeout(() => swimFish(2), random(10, 18) * 1000);
+  }
+
+  /* Placeholder shown until your photo file is uploaded */
+  document.querySelectorAll("img.photo").forEach(img => {
+    const name = img.getAttribute("src");
+    const swap = () => {
+      img.onerror = null;
+      img.src = "data:image/svg+xml," + encodeURIComponent(
+        `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="800" height="600" fill="#dbeefa"/><text x="400" y="310" font-family="Arial" font-size="40" fill="#06213a" text-anchor="middle">Add photo: ${name}</text></svg>`);
+    };
+    img.onerror = swap;
+    if (img.complete && !img.naturalWidth) swap();
+  });
+</script>
+</body>
+</html>
